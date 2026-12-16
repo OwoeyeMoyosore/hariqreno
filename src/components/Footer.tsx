@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { BRAND, PAINTS, PHONE, PHOTO_CREDIT, SERVICE_AREA, TAGLINE } from '../data/site'
+import { BRAND, PAINTS, PHONE,  SERVICE_AREA, TAGLINE } from '../data/site'
 import { SERVICES } from '../data/services'
 import { telHref } from '../lib'
 import ChatLink from './ChatLink'
@@ -22,7 +22,9 @@ export default function Footer() {
         </div>
         <div className="footer-cols">
           <div>
-            <p className="footer-brand">{BRAND}</p>
+            <Link to="/" className="footer-brand" aria-label={`${BRAND} home`}>
+              <img src="/images/logo.jpg" alt="" />
+            </Link>
             <p>{TAGLINE}</p>
           </div>
           <div>
@@ -44,7 +46,7 @@ export default function Footer() {
         </div>
         <div className="footer-bottom">
           <p>© 2026 {BRAND}</p>
-          <p className="credit">{PHOTO_CREDIT}</p>
+          {/* <p className="credit">{PHOTO_CREDIT}</p> */}
           <a href="#top" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0 }) }}>Back to top</a>
         </div>
       </div>

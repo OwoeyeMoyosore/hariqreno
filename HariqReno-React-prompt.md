@@ -39,7 +39,7 @@ Contrast: all text at least 4.5:1, visible `:focus-visible` outline in blue (whi
 ## Shared layout
 - **Header** (sticky, translucent white with blur, bottom hairline): logo link "HariqReno" left; right: Services, Emergency, Call [PHONE] (`tel:`), WhatsApp, and a blue "Get a quote" button. On mobile collapse to a menu button with a full-width panel; keep Call and Get a quote always reachable.
 - **Footer** (dark): 12px strip of the six paint chips on top; large line "Ready when your home is" with white "Get a quote" and outlined "Book an appointment" buttons; then three columns (brand + one-line description "Home renovation, installation and emergency damage restoration"; Services links to all eight service pages; Contact: Call, Message on WhatsApp, "Serving [SERVICE_AREA]"); bottom row: "© 2026 HariqReno", the photo credit line, "Back to top" link. All footer links at least 40px tall.
-- Photo credit: "Photos from Unsplash by Brian Wangenheim, Theme Photos, Alex Cooper, Clay Banks, Bailey Alexander, Franco Debartolo, Sleepline and Brett Jordan".
+<!-- - Photo credit: "Photos from Unsplash by Brian Wangenheim, Theme Photos, Alex Cooper, Clay Banks, Bailey Alexander, Franco Debartolo, Sleepline and Brett Jordan". -->
 
 ## Photos
 Copy these 8 files from `~/Downloads` into `public/images/` and rename:

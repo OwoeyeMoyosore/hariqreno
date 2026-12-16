@@ -11,7 +11,9 @@ export default function Header() {
   return (
     <header className="header">
       <div className="container header-bar">
-        <Link to="/" className="logo">{BRAND}</Link>
+        <Link to="/" className="logo" aria-label={`${BRAND} home`}>
+          <img src="/images/logo.jpg" alt="" />
+        </Link>
         <nav className="nav-desktop" aria-label="Main">
           <NavLink to="/services">Services</NavLink>
           <NavLink to="/services/emergency">Emergency</NavLink>

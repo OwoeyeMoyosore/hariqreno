@@ -1,5 +1,5 @@
 import { Link, useNavigate } from 'react-router-dom'
-import { PHONE } from '../data/site'
+import { PHONE, SERVICE_AREA } from '../data/site'
 import { telHref } from '../lib'
 import { useFormValues, usePageTitle } from '../hooks'
 import ChatLink from '../components/ChatLink'
@@ -16,8 +16,9 @@ export default function Home() {
     <>
       <section className="hero container">
         <div className="hero-copy">
-          <h1>Give your home a fresh start</h1>
-          <p className="lead">Painting, drywall, floors, bathrooms, full renovations and the small installs in between</p>
+          {/* <h1>Give your home a fresh start</h1> */}
+          <h1>HARIQ Home Renovations </h1>
+          <p className="lead">Painting, drywall, floors, kitchens, bathrooms, full renovations and the small installs in between in {SERVICE_AREA}</p>
           <div className="btn-row">
             <Link className="btn btn-primary" to="/quote">Get a quote</Link>
             <Link className="btn btn-secondary" to="/appointment">Book an appointment</Link>
@@ -38,7 +39,8 @@ export default function Home() {
 
       <section className="band" aria-labelledby="emergency-h">
         <div className="container band-inner">
-          <h2 id="emergency-h">Emergency property damage restoration and reconstruction</h2>
+          {/* <h2 id="emergency-h">Emergency property damage restoration and reconstruction</h2> */}
+          <h2 id="emergency-h">We're home owners ourselves, so we understand your needs</h2>
           <div className="btn-row">
             <a className="btn btn-light" href={telHref(PHONE)}>Call {PHONE}</a>
             <ChatLink className="btn btn-outline-light">WhatsApp</ChatLink>

@@ -1,17 +1,17 @@
 // Edit these values (or set them in .env) before launch.
 const env = import.meta.env
 
-export const PHONE: string = env.VITE_PHONE || '[YOUR PHONE]'
-export const WHATSAPP_NUMBER: string = env.VITE_WHATSAPP_NUMBER || ''
+export const PHONE: string = env.VITE_PHONE || '(647) 561-8260'
+export const WHATSAPP_NUMBER: string = env.VITE_WHATSAPP_NUMBER || '16475618260'
 // Later: a WhatsApp chat link or a chatbot integration URL.
 export const CHAT_LINK: string = env.VITE_CHAT_LINK || ''
-export const SERVICE_AREA: string = env.VITE_SERVICE_AREA || '[YOUR SERVICE AREA]'
+export const SERVICE_AREA: string = env.VITE_SERVICE_AREA || 'Toronto & GTA'
 
 export const BRAND = 'HariqReno'
 export const TAGLINE = 'Home renovation, installation and emergency damage restoration'
 
-export const PHOTO_CREDIT =
-  'Photos from Unsplash by Brian Wangenheim, Theme Photos, Alex Cooper, Clay Banks, Bailey Alexander, Franco Debartolo, Sleepline and Brett Jordan'
+// export const PHOTO_CREDIT =
+//   'Photos from Unsplash by Brian Wangenheim, Theme Photos, Alex Cooper, Clay Banks, Bailey Alexander, Franco Debartolo, Sleepline and Brett Jordan'
 
 export interface Paint {
   name: string

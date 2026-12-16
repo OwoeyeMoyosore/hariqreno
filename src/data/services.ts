@@ -32,7 +32,7 @@ export const SERVICES: Service[] = [
     width: 800,
     height: 534,
     alt: 'Room with taped and mudded drywall',
-    headline: 'Smooth walls, ready for paint',
+    headline: 'Renew, Restore, Elevate',
     lead: 'New board, repairs and finishing for walls and ceilings',
     tiles: [
       { title: 'Hanging', text: 'New drywall for walls and ceilings' },
@@ -181,6 +181,26 @@ export const SERVICES: Service[] = [
       { title: 'Reconstruction', text: 'Drywall, floors and paint' },
     ],
     tips: ['Photos of the damage', 'What happened and when', 'Whether water or power is off'],
+  },
+  {
+    slug: 'general-handyman',
+    name: 'General Handyman',
+    formValue: 'General Handyman',
+    oneLiner: 'Small repairs, maintenance and installations',
+    chip: '#e8dfd2',
+    image: '/images/furniture.jpg',
+    width: 800,
+    height: 450,
+    alt: 'Hand holding a screwdriver during a home installation',
+    headline: 'The small jobs around your home, handled',
+    lead: 'Reliable repairs, maintenance and installations',
+    tiles: [
+      { title: 'Repairs', text: 'Fixing everyday wear and minor damage' },
+      { title: 'Installations', text: 'Fixtures, shelving and home accessories' },
+      { title: 'Assembly', text: 'Furniture and equipment assembled securely' },
+      { title: 'Maintenance', text: 'Small upkeep tasks around the home' },
+    ],
+    tips: ['A short list of jobs you need done', 'Photos of the items or areas involved', 'Whether you have any materials already'],
   },
 ]
 

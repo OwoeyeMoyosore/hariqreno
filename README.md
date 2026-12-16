@@ -24,10 +24,10 @@ Copy `.env.example` to `.env` and set:
 
 | Variable               | Used for                                                                             |
 | ---------------------- | ------------------------------------------------------------------------------------ |
-| `VITE_PHONE`           | Every Call link (shows `[YOUR PHONE]` until set)                                     |
-| `VITE_WHATSAPP_NUMBER` | `https://wa.me/<number>` links, digits only with country code                        |
+| `VITE_PHONE`           | Every Call link (defaults to `(647) 561-8260`)                                      |
+| `VITE_WHATSAPP_NUMBER` | `https://wa.me/<number>` links (defaults to `16475618260`)                          |
 | `VITE_CHAT_LINK`       | A WhatsApp chat link or chatbot URL. When set, it replaces the wa.me link everywhere |
-| `VITE_SERVICE_AREA`    | Footer "Serving ..." (shows `[YOUR SERVICE AREA]` until set)                         |
+| `VITE_SERVICE_AREA`    | Footer "Serving ..." (defaults to `Toronto & GTA`)                                |
 
 The same defaults live in `src/data/site.ts`.
 
